@@ -1,0 +1,30 @@
+PORTFÓLIO PROFISSIONAL — JOSIELLE GUEDES
+
+ARQUIVOS
+- index.html: conteúdo da página
+- style.css: identidade visual e responsividade
+- script.js: menu mobile e ano automático
+- assets/foto.jpg: foto profissional já adicionada
+
+ANTES DE PUBLICAR
+1. Sua foto profissional e seu e-mail já foram inseridos.
+2. Revise formação, experiência, ferramentas e projetos. Confirme especialmente a situação atual do MBA e os níveis das ferramentas. Ajuste qualquer informação que não represente sua experiência atual.
+4. Adicione imagens reais dos dashboards quando estiverem prontas. Não apresente os gráficos ilustrativos como capturas reais de projetos.
+5. Se quiser, adicione links para GitHub/repositórios e um botão para baixar seu currículo em PDF.
+
+PUBLICAR NO GITHUB PAGES
+1. Crie/acesse sua conta em https://github.com/
+2. Crie um repositório público chamado exatamente: josielleguedes.github.io
+3. Envie os arquivos index.html, style.css, script.js e a pasta assets para a raiz do repositório.
+4. No GitHub, abra Settings > Pages.
+5. Em Build and deployment, escolha Deploy from a branch; branch main; pasta /(root); clique Save.
+6. Aguarde alguns minutos e acesse https://josielleguedes.github.io/
+
+DICA: se o nome de usuário do GitHub for, por exemplo, josielleguedes, o repositório deve ser josielleguedes.github.io e o endereço será https://josielleguedes.github.io/
+
+Este é um modelo inicial. Revise e personalize todas as informações antes de divulgar.
+
+PERFIL GITHUB: https://github.com/josielleguedes
+E-MAIL: josiellegeudees123@gmail.com
+
+IMPORTANTE: este material ainda precisa de revisão final antes da publicação. Os projetos e gráficos devem ser conferidos e complementados com evidências reais.
