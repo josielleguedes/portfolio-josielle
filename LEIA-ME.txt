@@ -1,0 +1,7 @@
+PORTFOLIO - JOSIELLE GUEDES
+
+ARQUIVOS PARA ENVIAR AO GITHUB (conteudo da pasta):
+index.html, style.css, script.js e a pasta assets/
+
+assets/ contem: foto.jpg (adicione a sua), dash-desafio-dnc.jpg, dash-vendas.jpg,
+dash-producao.jpg, dash-rh.jpg e Josielle_Guedes_CV.pdf
